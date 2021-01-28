@@ -108,6 +108,9 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 ## CONSTANT DOUBLE (![][orange]![][blue]![][unknown]![][unknown]![][unknown]![][unknown]![][unknown]![][unknown]) - Pushes a floating-pointe number to the stack with the last two numbers after the decimal place
 … 🠪 …, NumberValue
 
+## STRING (![][red]) - Pushes a string to the stack - right click with a named piece of paper to change the string
+… 🠪 …, StringValue
+
 ***
 
 ## RETURN (![][lime]) - Ends program execution
