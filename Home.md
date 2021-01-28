@@ -46,7 +46,7 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 ## RAYCAST BLOCK POSITION (![][blue]![][green]) - Performs a raycast given the position (second vector from top) and look (top vector) and pushes the found block position (if succeeded) to the stack, followed by a 0 for success and 1 for failure.
 …, NumberValue (6) 🠪 …, NumberValue (4)
 
-## RAYCAST BLOCK POSITION (![][blue]![][brown]) - Performs a raycast given the position (second vector from top) and look (top vector) and pushes a vector representing the side of the block looked at (if succeeded) to the stack, followed by a 0 for success and 1 for failure.
+## RAYCAST BLOCK SIDE (![][blue]![][brown]) - Performs a raycast given the position (second vector from top) and look (top vector) and pushes a vector representing the side of the block looked at (if succeeded) to the stack, followed by a 0 for success and 1 for failure.
 …, NumberValue (6) 🠪 …, NumberValue (4)
 
 ***
