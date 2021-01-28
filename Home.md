@@ -54,7 +54,7 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 ## ENTITY POSITION (![][purple]![][green]) - Pushes the position of the entity on the top of the stack to the stack
 …, EntityValue 🠪 …, NumberValue (3)
 
-## ENTITY POSITION (![][purple]![][brown]) - Pushes the eye position of the entity on the top of the stack to the stack
+## ENTITY EYE POSITION (![][purple]![][brown]) - Pushes the eye position of the entity on the top of the stack to the stack
 …, EntityValue 🠪 …, NumberValue (3)
 
 ## ENTITY LOOK (![][purple]![][blue]) - Pushes the look vector of the entity on the top of the stack to the stack
