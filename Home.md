@@ -76,7 +76,7 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 ## ADD MOTION (![][light-gray]![][brown]) - Adds motion to the entity specified
 …, EntityValue, NumberValue (3) 🠪 …
 
-## CREATE ENTITY (![][light-gray]![][blue]) - Summons the entity via registry name (eg, `minecraft:cow`) at the specified position
+## SPAWN ENTITY (![][light-gray]![][blue]) - Summons the entity via registry name (eg, `minecraft:cow`) at the specified position
 …, StringValue (2), NumberValue (3) 🠪 …, EntityValue
 
 ## CREATE EXPLOSION (![][light-gray]![][purple]) - Creates an explosion that does not destroy blocks with size specified on the top of the stack and position beneath that
@@ -84,6 +84,20 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 
 ## MOVE BLOCK (![][light-gray]![][cyan]) - Moves the block at the second vector on the stack by the delta vector on the top of the stack
 …, NumberValue (6) 🠪 …
+
+## MODIFY ENTITY NBT (![][light-gray]![][light-gray]) - Sets the entity's NBT data
+…, EntityValue, NBTValue 🠪 …
+
+***
+
+## NEW NBT (![][gray]![][green]) - Pushes a blank NBTValue to the stack
+… 🠪 …, NBTValue
+
+## NBT GET (![][gray]![][brown]) - Gets a value from a NBT tag and pushes it to the stack. Uses `.` to indicate nested NBT, such as `Item.Count` for `{Item:{Count:1b}}`
+…, NBTValue, StringValue 🠪 …, Value
+
+## NBT SET (![][gray]![][blue]) - Sets a value on a NBT tag, keeping the NBT tag on the stack. Uses `.` to indicate nested NBT, such as `Item.Count` for `{Item:{Count:1b}}`
+…, NBTValue, StringValue, Value 🠪 …, NBTValue
 
 ***
 
