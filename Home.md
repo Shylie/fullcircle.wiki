@@ -90,14 +90,25 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 
 ***
 
+### Valid NBT types
+Formatted as `type (fullcircle type)` are any of the following:
+* byte (NumberValue)
+* short (NumberValue)
+* int (NumberValue)
+* long (NumberValue)
+* float (NumberValue)
+* double (NumberValue)
+* string (StringValue)
+* nbt (NBTValue)
+
 ## NEW NBT (![][gray]![][green]) - Pushes a blank NBTValue to the stack
 … 🠪 …, NBTValue
 
 ## NBT GET (![][gray]![][brown]) - Gets a value from a NBT tag and pushes it to the stack. Uses `.` to indicate nested NBT, such as `Item.Count` for `{Item:{Count:1b}}`
 …, NBTValue, StringValue 🠪 …, Value
 
-## NBT SET (![][gray]![][blue]) - Sets a value on a NBT tag, keeping the NBT tag on the stack. Uses `.` to indicate nested NBT, such as `Item.Count` for `{Item:{Count:1b}}`
-…, NBTValue, StringValue, Value 🠪 …, NBTValue
+## NBT SET (![][gray]![][blue]) - Sets a value on a NBT tag of the given type, keeping the NBT tag on the stack. Uses `.` to indicate nested NBT, such as `Item.Count` for `{Item:{Count:1b}}`
+…, NBTValue, StringValue (value location), StringValue ([value type](#Valid-NBT-types)), Value 🠪 …, NBTValue
 
 ***
 
