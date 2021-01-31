@@ -70,8 +70,8 @@ A spell is an instance of a VM executing bytecode compiled from terracotta block
 
 ***
 
-## PAUSE (![][light-gray]![][green]) - Pauses execution of the spell for a tick
-… 🠪 …
+## PAUSE (![][light-gray]![][green]) - Pauses execution of the spell
+…, NumberValue 🠪 …
 
 ## ADD MOTION (![][light-gray]![][brown]) - Adds motion to the entity specified
 …, EntityValue, NumberValue (3) 🠪 …
